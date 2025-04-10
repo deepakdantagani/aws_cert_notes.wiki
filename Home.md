@@ -1,1 +1,2 @@
-Welcome to the aws_cert_notes wiki!
+   Types of cloud services and how they work
+    [Basics](aws-certification-basics)
