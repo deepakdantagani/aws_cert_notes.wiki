@@ -1,7 +1,7 @@
 # AWS Certification Notes
 
 ##introduction
-- [[Basics]]
+- [[foundational-aws-cloud-formation.md]]
 
 ## Services
 - [[EC2 Overview]]

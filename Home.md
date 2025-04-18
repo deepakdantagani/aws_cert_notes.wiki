@@ -1,3 +1,0 @@
-
-
-    [Basics](aws-certification-basics)
